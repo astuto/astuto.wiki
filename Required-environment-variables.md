@@ -1,5 +1,5 @@
 You have to define the following environment variables in a file named `.env` (which has to be placed in the root directory):
-* `ENVIRONMENT`="development" | "production" => the environment in which Astuto has to run.
+* `ENVIRONMENT`="development" => the environment in which Astuto has to run. Soon "production" will also be available as environment.
 * `POSTGRES_USER`="yourusernamehere" => the username you will use to access the database.
 * `POSTGRES_PASSWORD`="yourpasswordhere" => the password you will use to access the database.
 * `APP_NAME`="Your App Name" => the name of your app/software/... It will appear in the header and title of the website.
