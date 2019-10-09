@@ -1,5 +1,6 @@
 **Top priority right now**:
 * Setup Astuto to send emails.
+* Launch Astuto in "production" environment.
 * Add a setting in user profile to enable/disable email notifications.
 * A user should be able to follow a post. When following a post, a user should receive an email when a post update is published for that post.
 * The system should send user an email when it gets a reply to a comment.
