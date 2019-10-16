@@ -1,9 +1,12 @@
-First of all, create a file named `.env` in the root directory of Astuto.
-Then you have to define the following environment variables in the `.env` file (you can take a look at an example `.env` file [here](https://github.com/riggraz/astuto/blob/master/.env-example)):
+**Note 1**: check whether a file named `.env` is present in the root directory of Astuto. If not, create it. You can copy the template of [.env-example](https://github.com/riggraz/astuto/blob/master/.env-example).  
+  
+**Note 2**: each time you change an environment variable inside `.env` you need to stop docker containers and run `script/docker-run.sh` to start them again.
+
+You **have to** define the following environment variables inside the `.env` file.
 
 | Name                | Possible values             | Description                                                                                                                                                                                                                                                              |
 |---------------------|-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ENVIRONMENT         | "development", "production" | The environment in which Astuto has to run\. If you don't know what it is, use "production"\.                                                                                                                                                                            |
+| ENVIRONMENT         | "development", "production" | The environment in which Astuto has to run\. If you don't know what it is, use "production"\. You should run `script/docker-update.sh` after changing this\.                                                                                                                                                                            |
 | SECRET\_KEY\_BASE   | string of 64 chars          | Copy the 64 random hex characters from [this website](https://www.grc.com/passwords.htm)\.                                                                                                                                                                                                                    |
 | POSTGRES\_USER      | string                      | Username to access the database\. It will also be the name of the database\.                                                                                                                                                                                             |
 | POSTGRES\_PASSWORD  | string                      | Password to access the database\.                                                                                                                                                                                                                                        |
