@@ -1,5 +1,8 @@
-You have to define the following environment variables in a file named `.env` (which has to be placed in the root directory):
-* `ENVIRONMENT`="development" => the environment in which Astuto has to run. Soon "production" will also be available as environment.
+First of all, create a file named `.env` in the root directory of Astuto.
+Then you have to define the following environment variables in the `.env` file (you can take a look at an example `.env` file [here](https://github.com/riggraz/astuto/blob/master/.env-example)):
+
+* `ENVIRONMENT`="development" | "production" => the environment in which Astuto has to run. If you don't know what it is, use "production".
+* `SECRET_KEY_BASE`="secretkey" => copy the 64 random hex from [this website](https://www.grc.com/passwords.htm).
 * `POSTGRES_USER`="yourusernamehere" => the username you will use to access the database.
 * `POSTGRES_PASSWORD`="yourpasswordhere" => the password you will use to access the database.
 * `APP_NAME`="Your App Name" => the name of your app/software/... It will appear in the header and title of the website.
