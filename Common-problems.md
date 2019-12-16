@@ -1,3 +1,5 @@
+**If you could not find help here, consider [opening an issue](https://github.com/riggraz/astuto/issues).**
+
 # During run and update scripts
 
 ## Yarn warnings
