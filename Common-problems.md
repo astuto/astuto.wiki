@@ -10,6 +10,9 @@ You probably changed `POSTGRES_USER` and/or `POSTGRES_PASSWORD` after creating t
 * If you are good with the old credentials: set the two environment variables to their previous values.
 * If you want to keep the new credentials: manually provision `postgres` Docker container and change the credentials of the database.
 
+## Command "webpack-dev-server" not found
+You probably changed `ENVIRONMENT` in your `.env` file and launched with `script/docker-run.sh`. Instead, you need to launch `script/docker-update-and-run.sh`.
+
 # Miscellaneous
 
 ## CSS and JS changes aren't picked up in production
