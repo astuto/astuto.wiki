@@ -13,6 +13,9 @@ You probably changed `POSTGRES_USER` and/or `POSTGRES_PASSWORD` after creating t
 ## Command "webpack-dev-server" not found
 You probably changed `ENVIRONMENT` in your `.env` file and launched with `script/docker-run.sh`. Instead, you need to launch `script/docker-update-and-run.sh`.
 
+## standard_init_linux.go:211: exec user process caused "no such file or directory"
+This is a known issue of Astuto on Windows. As of today there are no fixes for this problem. We do not have enough time to work on Windows support: if you are interested, you can [contribute to Astuto](https://github.com/riggraz/astuto#contributing) to improve Windows support.
+
 # Miscellaneous
 
 ## CSS and JS changes aren't picked up in production
