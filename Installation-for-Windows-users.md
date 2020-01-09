@@ -46,3 +46,5 @@ volumes:
 ```
 
 4. Follow steps 4-5 of the installation guide of the README.
+
+If you were able to install Astuto on Windows contact us by [email](mailto:riccardo.graziosi97@gmail.com) or [Discord](https://discord.gg/SrtUMRp). If you weren't, it was probably due to the [standard_init_linux.go:211 error](https://github.com/riggraz/astuto/wiki/Common-problems#standard_init_linuxgo211-exec-user-process-caused-no-such-file-or-directory). If you encountered another problem contact us or [open an issue](https://github.com/riggraz/astuto/issues).
